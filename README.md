@@ -54,4 +54,7 @@ By applying this approach, testing teams can ensure higher **coverage, efficienc
 
 In conclusion, this project highlights how integrating **Selenium WebDriver, Python, CSV files, and VS Code** creates a robust data-driven testing framework that can be scaled and adapted to a wide range of software testing needs.
 
+*OUTPUT*
+
+<img width="947" height="494" alt="Image" src="https://github.com/user-attachments/assets/022670b5-e46b-4c2f-9476-856b5c435699" />
 
